@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#7a3cff" />
+  <title>Henry Bakeries — Cake Ordering</title>
+  <meta name="description" content="Order delicious cakes, cupcakes, and pastries from Henry Bakeries. Fast delivery, custom designs, and fresh ingredients." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <noscript>
+    <div style="padding:1rem;background:#fff3cd;color:#664d03;text-align:center;">
+      This site requires JavaScript to place orders. Please enable JavaScript in your browser.
+    </div>
+  </noscript>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#hero" class="brand">
+                <span class="brand-mark">🍰</span>
+        <span class="brand-name">Henry Bakeries</span>
+      </a>
+
+      <nav class="nav">
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="cart-btn" id="openCartBtn" aria-haspopup="dialog" aria-controls="cartPanel">
+        <span class="cart-icon">🛒</span>
+        <span>Cart</span>
+        <span class="cart-badge" id="cartCount" aria-live="polite">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1 class="hero-title">Order Your Dream Cake</h1>
+          <p>Freshly baked cakes, cupcakes, and pastries delivered to your door. Custom designs available.</p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">Shop Cakes</a>
+            <a href="#about" class="btn btn-ghost">Learn More</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+                    <div class="cake-blob"></div>
+          <div class="sprinkle sprinkle-1"></div>
+          <div class="sprinkle sprinkle-2"></div>
+          <div class="sprinkle sprinkle-3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="section" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="menu-title">Our Bestsellers</h2>
+          <p>Hand-picked favorites loved by our customers.</p>
+        </div>
+
+        <div class="filters" role="tablist" aria-label="Filter cakes by category">
+          <button class="chip is-active" role="tab" aria-selected="true" data-filter="all">All</button>
+          <button class="chip" role="tab" aria-selected="false" data-filter="chocolate">Chocolate</button>
+          <button class="chip" role="tab" aria-selected="false" data-filter="fruit">Fruit</button>
+          <button class="chip" role="tab" aria-selected="false" data-filter="classic">Classic</button>
+          <button class="chip" role="tab" aria-selected="false" data-filter="cupcakes">Cupcakes</button>
+        </div>
+
+        <div class="grid" id="productGrid" aria-live="polite">
+          <!-- Products injected by JS -->
+        </div>
+
+        <div class="custom-cta">
+          <div class="custom-card">
+            <div class="custom-copy">
+              <h3>Need a Custom Cake?</h3>
+              <p>Choose size, flavor, frosting, and decoration. Perfect for birthdays, weddings, and celebrations.</p>
+              <button class="btn btn-secondary" id="openBuilderBtn">Build a Custom Cake</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section alt" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="about-title">About Henry Bakeries</h2>
+          <p>We bake daily with premium ingredients to craft delightful desserts that taste as good as they look.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-card">
+            <h3>Freshly Baked</h3>
+            <p>Every cake is baked to order for peak freshness and flavor. No frozen shortcuts.</p>
+          </div>
+          <div class="about-card">
+            <h3>Custom Designs</h3>
+            <p>From elegant tiers to fun character cakes, our decorators bring your ideas to life.</p>
+          </div>
+          <div class="about-card">
+            <h3>Fast Delivery</h3>
+            <p>Same-day and scheduled delivery options are available across the city.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+ 
+    <!-- Featured -->
+    <section class="section" id="featured" aria-labelledby="featured-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="featured-title">Chocolate Fudge Layered Bliss</h2>
+          <p>Our signature layered chocolate fudge cake.</p>
+        </div>
+        <figure class="card" style="max-width:900px;margin:0 auto;">
+                            </figure>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="contact-title">Contact</h2>
+          <p>Have questions or special requests? We’re here to help.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Store</h3>
+            <p>123 Baker Street, Sweet City</p>
+            <p>Open Daily 8am – 8pm</p>
+          </div>
+          <div class="contact-card">
+            <h3>Call</h3>
+            <p><a href="tel:0597553530">0597553530</a></p>
+            <p><a href="mailto:orders@henrybakeries.example">orders@henrybakeries.example</a></p>
+          </div>
+          <div class="contact-card">
+            <h3>Follow</h3>
+            <p>
+              <a href="#" aria-label="Instagram">Instagram</a> ·
+              <a href="#" aria-label="Facebook">Facebook</a> ·
+              <a href="#" aria-label="TikTok">TikTok</a>
+            </p>
+          </div>
+          <div class="contact-card">
+            <h3>Feedback</h3>
+            <form id="feedbackForm" action="https://formspree.io/f/xzzvorqy" method="POST">
+              <label>
+                <span>Name</span>
+                <input type="text" name="name" placeholder="Your name" required />
+              </label>
+              <label>
+                <span>Email</span>
+                <input type="email" name="_replyto" placeholder="you@example.com" required />
+              </label>
+              <label class="wide">
+                <span>Message</span>
+                <textarea name="message" rows="4" placeholder="How can we improve?" required></textarea>
+              </label>
+              <div class="modal-actions" style="padding:0;margin-top:10px;border-top:0;justify-content:flex-start;">
+                <button type="submit" class="btn btn-primary">Send Feedback</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Henry Bakeries. All rights reserved.</p>
+      <a class="to-top" href="#top" aria-label="Back to top">↑ Back to top</a>
+    </div>
+  </footer>
+
+  <!-- Cart Overlay + Panel -->
+  <div class="overlay" id="cartOverlay" hidden></div>
+  <aside class="cart-panel closed" id="cartPanel" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-describedby="cartDesc">
+    <div class="cart-header">
+      <h3 id="cartTitle">Your Cart</h3>
+      <button class="icon-btn" id="closeCartBtn" aria-label="Close cart">✕</button>
+    </div>
+    <p id="cartDesc" class="sr-only">List of items you intend to purchase</p>
+    <div class="cart-body" id="cartItems">
+      <!-- Cart items injected by JS -->
+    </div>
+    <div class="cart-summary">
+      <div class="row">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">$0.00</strong>
+      </div>
+      <div class="row">
+        <span>Delivery</span>
+        <strong id="deliveryFee">$0.00</strong>
+      </div>
+      <div class="row total">
+        <span>Total</span>
+        <strong id="cartTotal">$0.00</strong>
+      </div>
+      <div class="cart-actions">
+        <button class="btn btn-secondary" id="clearCartBtn">Clear Cart</button>
+        <button class="btn btn-primary" id="checkoutBtn">Checkout</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Checkout Modal -->
+  <div class="modal hidden" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="checkoutTitle">Checkout</h3>
+        <button class="icon-btn" id="closeCheckoutBtn" aria-label="Close checkout">✕</button>
+      </div>
+      <form id="checkoutForm" class="modal-body" novalidate>
+        <fieldset class="field-grid">
+          <legend class="sr-only">Contact details</legend>
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" placeholder="Jane Doe" required />
+          </label>
+          <label>
+            <span>Phone</span>
+            <input type="tel" name="phone" placeholder="0597553530" required />
+          </label>
+          <label class="wide">
+            <span>Email (optional)</span>
+            <input type="email" name="email" placeholder="jane@example.com" />
+          </label>
+          <label class="wide">
+            <span>Address</span>
+            <input type="text" name="address" placeholder="123 Baker Street" required />
+          </label>
+          <label>
+            <span>Delivery date</span>
+            <input type="date" name="date" required />
+          </label>
+          <label>
+            <span>Delivery time</span>
+            <input type="time" name="time" required />
+          </label>
+          <label class="wide">
+            <span>Notes</span>
+            <textarea name="notes" rows="3" placeholder="Any allergies or special instructions?"></textarea>
+          </label>
+        </fieldset>
+
+        <fieldset class="pay-grid" id="paymentOptions">
+          <legend>Payment</legend>
+          <label class="radio">
+            <input type="radio" name="payment" value="cod" checked />
+            <span>Cash on Delivery</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="payment" value="momo" />
+            <span>Mobile Money Transfer</span>
+          </label>
+          <div id="momoFields" class="momo-fields" style="display:none;margin-top:8px;gap:10px;align-items:center;grid-template-columns:repeat(2,1fr);">
+            <label>
+              <span>Network</span>
+              <select name="momo_network">
+                <option value="MTN">MTN</option>
+                <option value="TELECEL">TELECEL</option>
+                <option value="AIRTELTIGO">AIRTELTIGO</option>
+              </select>
+            </label>
+            <label>
+              <span>Merchant Number</span>
+              <input type="text" name="momo_number" value="0597553530" readonly />
+            </label>
+            <p class="card-desc" style="grid-column:1/-1;margin:6px 0 0;color:var(--muted);">Transfer to the number above and keep your reference for delivery confirmation.</p>
+          </div>
+        </fieldset>
+
+        <div class="order-total">
+          <span>Total</span>
+          <strong id="checkoutTotal">$0.00</strong>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" id="cancelCheckoutBtn">Cancel</button>
+          <button type="submit" class="btn btn-primary">Place Order</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Custom Cake Builder Modal -->
+  <div class="modal hidden" id="builderModal" role="dialog" aria-modal="true" aria-labelledby="builderTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="builderTitle">Build Your Custom Cake</h3>
+        <button class="icon-btn" id="closeBuilderBtn" aria-label="Close builder">✕</button>
+      </div>
+      <form id="builderForm" class="modal-body">
+        <div class="builder-grid">
+          <label>
+            <span>Size</span>
+            <select name="size" required>
+              <option value="6">6" (serves ~6)</option>
+              <option value="8">8" (serves ~10)</option>
+              <option value="10">10" (serves ~16)</option>
+              <option value="12">12" (serves ~24)</option>
+            </select>
+          </label>
+          <label>
+            <span>Flavor</span>
+            <select name="flavor" required>
+              <option value="vanilla">Vanilla</option>
+              <option value="chocolate">Chocolate</option>
+              <option value="red-velvet">Red Velvet</option>
+              <option value="lemon">Lemon</option>
+            </select>
+          </label>
+          <label>
+            <span>Frosting</span>
+            <select name="frosting" required>
+              <option value="buttercream">Buttercream</option>
+              <option value="ganache">Chocolate Ganache</option>
+              <option value="cream-cheese">Cream Cheese</option>
+              <option value="whipped">Whipped Cream</option>
+            </select>
+          </label>
+          <label class="wide">
+            <span>Message on Cake</span>
+            <input type="text" name="message" maxlength="40" placeholder="Happy Birthday!" />
+          </label>
+        </div>
+        <div class="order-total">
+          <span>Estimated Price</span>
+          <strong id="builderPrice">$0.00</strong>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" id="cancelBuilderBtn">Cancel</button>
+          <button type="submit" class="btn btn-primary">Add to Cart</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toasts -->
+  <div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="true"></div>
+
+  <script>
+    // Set dynamic year
+    document.addEventListener('DOMContentLoaded', () => {
+      const y = document.getElementById('year');
+      if (y) y.textContent = new Date().getFullYear();
+    });
+  </script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
